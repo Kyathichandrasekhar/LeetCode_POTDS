@@ -464,6 +464,7 @@
 | [0703-kth-largest-element-in-a-stream](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1201-ugly-number-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -546,6 +547,7 @@
 | [1017-convert-to-base-2](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1017-convert-to-base-2) |
 | [1137-n-th-tribonacci-number](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1352-product-of-the-last-k-numbers) |
 | [1362-closest-divisors](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1362-closest-divisors) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -587,6 +589,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -772,6 +775,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1201-ugly-number-iii) |
 | [2413-smallest-even-multiple](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2413-smallest-even-multiple) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -1057,4 +1061,20 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
