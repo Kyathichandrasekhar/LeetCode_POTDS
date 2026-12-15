@@ -49,6 +49,7 @@
 | [0290-word-pattern](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0290-word-pattern) |
 | [0301-remove-invalid-parentheses](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0301-remove-invalid-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0387-first-unique-character-in-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0678-valid-parenthesis-string) |
 | [0844-backspace-string-compare](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0856-score-of-parentheses) |
@@ -524,6 +525,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0349-intersection-of-two-arrays) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0380-insert-delete-getrandom-o1) |
 | [0387-first-unique-character-in-a-string](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0387-first-unique-character-in-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0424-longest-repeating-character-replacement) |
 | [0454-4sum-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0454-4sum-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0525-contiguous-array) |
@@ -855,6 +857,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0904-fruit-into-baskets) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
