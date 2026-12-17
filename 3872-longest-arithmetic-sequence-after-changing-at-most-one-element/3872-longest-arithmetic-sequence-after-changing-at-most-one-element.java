@@ -1,5 +1,4 @@
 class Solution {
-
     public int longestArithmetic(int[] nums) {
 
         int[] xy = nums;
