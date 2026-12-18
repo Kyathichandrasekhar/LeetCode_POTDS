@@ -133,6 +133,7 @@
 | [0213-house-robber-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0217-contains-duplicate) |
+| [0239-sliding-window-maximum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0347-top-k-frequent-elements) |
@@ -300,6 +301,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0347-top-k-frequent-elements) |
 | [0630-course-schedule-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0630-course-schedule-iii) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -745,6 +747,7 @@
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0918-maximum-sum-circular-subarray) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
@@ -752,6 +755,7 @@
 ## Monotonic Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0239-sliding-window-maximum) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0918-maximum-sum-circular-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Recursion
@@ -867,6 +871,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0076-minimum-window-substring) |
+| [0239-sliding-window-maximum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0904-fruit-into-baskets) |
@@ -1158,4 +1163,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
