@@ -41,6 +41,7 @@
 | [0022-generate-parentheses](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0125-valid-palindrome) |
 | [0165-compare-version-numbers](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0165-compare-version-numbers) |
@@ -517,6 +518,7 @@
 | [0036-valid-sudoku](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0128-longest-consecutive-sequence) |
 | [0146-lru-cache](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0146-lru-cache) |
@@ -864,6 +866,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0904-fruit-into-baskets) |
