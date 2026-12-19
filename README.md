@@ -184,6 +184,7 @@
 | [1463-cherry-pickup-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1463-cherry-pickup-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1512-number-of-good-pairs](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1563-stone-game-v](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1563-stone-game-v) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -481,6 +482,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0387-first-unique-character-in-a-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0992-subarrays-with-k-different-integers) |
 | [1267-count-servers-that-communicate](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1267-count-servers-that-communicate) |
+| [1512-number-of-good-pairs](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1512-number-of-good-pairs) |
 | [2029-stone-game-ix](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2029-stone-game-ix) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -552,6 +554,7 @@
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1512-number-of-good-pairs](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1512-number-of-good-pairs) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -604,6 +607,7 @@
 | [1401-circle-and-rectangle-overlapping](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1510-stone-game-iv) |
+| [1512-number-of-good-pairs](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1563-stone-game-v](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1563-stone-game-v) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
