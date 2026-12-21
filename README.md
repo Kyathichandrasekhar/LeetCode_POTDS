@@ -211,6 +211,7 @@
 | [2301-match-substring-after-replacement](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2428-maximum-sum-of-an-hourglass) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2588-count-the-number-of-beautiful-subarrays) |
@@ -940,6 +941,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0287-find-the-duplicate-number) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1386-cinema-seat-allocation](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1386-cinema-seat-allocation) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
