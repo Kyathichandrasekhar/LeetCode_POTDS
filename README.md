@@ -605,6 +605,7 @@
 | [0062-unique-paths](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0070-climbing-stairs) |
 | [0233-number-of-digit-one](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0233-number-of-digit-one) |
+| [0319-bulb-switcher](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0380-insert-delete-getrandom-o1) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1201,4 +1202,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0239-sliding-window-maximum) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
