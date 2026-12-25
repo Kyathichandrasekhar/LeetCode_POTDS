@@ -408,6 +408,7 @@
 | [0547-number-of-provinces](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0572-subtree-of-another-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1020-number-of-enclaves) |
@@ -471,6 +472,7 @@
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0542-01-matrix](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0994-rotting-oranges) |
@@ -611,6 +613,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0486-predict-the-winner) |
 | [0523-continuous-subarray-sum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0523-continuous-subarray-sum) |
+| [0672-bulb-switcher-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0877-stone-game) |
 | [1017-convert-to-base-2](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1017-convert-to-base-2) |
@@ -953,6 +956,7 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0672-bulb-switcher-ii) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1386-cinema-seat-allocation](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1386-cinema-seat-allocation) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2433-find-the-original-array-of-prefix-xor) |
