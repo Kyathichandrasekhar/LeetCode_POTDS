@@ -181,6 +181,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1267-count-servers-that-communicate) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -530,6 +531,7 @@
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1201-ugly-number-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1201-ugly-number-iii) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
