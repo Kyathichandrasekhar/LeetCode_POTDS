@@ -163,6 +163,7 @@
 | [0733-flood-fill](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0746-min-cost-climbing-stairs) |
 | [0835-image-overlap](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0835-image-overlap) |
+| [0875-koko-eating-bananas](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0896-monotonic-array) |
@@ -528,6 +529,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0875-koko-eating-bananas](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/0875-koko-eating-bananas) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1201-ugly-number-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1201-ugly-number-iii) |
