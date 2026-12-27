@@ -69,6 +69,7 @@
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1839-longest-substring-of-all-vowels-in-order](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1839-longest-substring-of-all-vowels-in-order) |
 | [1844-replace-all-digits-with-characters](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -928,6 +929,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1839-longest-substring-of-all-vowels-in-order](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1839-longest-substring-of-all-vowels-in-order) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2747-count-zero-request-servers](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2747-count-zero-request-servers) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
