@@ -189,6 +189,7 @@
 | [1386-cinema-seat-allocation](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1406-stone-game-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1437-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1463-cherry-pickup-ii](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1463-cherry-pickup-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Kyathichandrasekhar/LeetCode_POTDS/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
